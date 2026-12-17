@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "拾比 Extract — 产品规格变本地对比表"
+  },
+  "extDesc": {
+    "message": "把任意产品页的规格抓取到本地清单，并排对比。读取页面结构化数据与规格表，全部离线完成。无账号、不上传、不猜测。"
+  },
+  "actionTitle": {
+    "message": "打开拾比 Extract"
+  },
+  "cmdOpen": {
+    "message": "打开拾比 Extract 侧边栏"
+  }
+}

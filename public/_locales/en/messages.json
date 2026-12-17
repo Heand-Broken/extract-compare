@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Extract Compare — product specs to a local comparison table"
+  },
+  "extDesc": {
+    "message": "Capture product specs from any page into a local list, then compare them side by side. Reads structured data and spec tables, works offline, no account, no uploads."
+  },
+  "actionTitle": {
+    "message": "Open Extract Compare"
+  },
+  "cmdOpen": {
+    "message": "Open the Extract Compare side panel"
+  }
+}
